@@ -86,7 +86,23 @@ Atualmente trabalho como Developer na Visionsoft, no desenvolvimento de software
 - Utilização de ferramentas como Jenkins (CI/CD), Jira (gestão de projeto) e Confluence (documentação).
 - Suporte a integrações e melhorias de sistema alinhadas com processos de negócio do setor segurador.
 
+#pagebreak()
+
 == Projetos
+
+#project(
+  name: "pretix PT Invoicing (open source, no PyPI)",
+  url: "https://github.com/afonsosantos/pretix-pt-invoicing",
+)
+- Plugin Django para a plataforma de bilhética pretix que emite faturas-recibo e notas de crédito certificadas através das APIs do Fact.pt e do Moloni.
+- Emissão em tarefas Celery em segundo plano, com proteção contra a emissão duplicada de documentos quando um pedido é repetido.
+- Coberto por testes automáticos, executados em CI com Python 3.11 a 3.14.
+
+#project(
+  name: "pretix euPago (open source, no PyPI)",
+  url: "https://github.com/afonsosantos/pretix-eupago",
+)
+- Plugin Django de pagamentos que adiciona Multibanco e MB WAY ao pretix através da euPago, com confirmação automática dos pagamentos.
 
 #project(
   name: "AI CMS (Projeto PyCon Portugal 2025)",
@@ -129,7 +145,7 @@ Atualmente trabalho como Developer na Visionsoft, no desenvolvimento de software
 )
 
 #certificates(
-  name: "Microsoft Certified: Azure Fundamentals (SC-900)",
+  name: "Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)",
   issuer: "Microsoft",
   date: "Jan 2023",
 )
@@ -156,14 +172,19 @@ Atualmente trabalho como Developer na Visionsoft, no desenvolvimento de software
 == Competências
 
 - Linguagens de Programação: PHP, JavaScript, Python, SQL
-- Frameworks & Bibliotecas: Vue.js, Nuxt, Laravel, Django, jQuery
+- Frameworks & Bibliotecas: Django, Wagtail, Laravel, Vue.js, Nuxt, jQuery
 - Frontend: Tailwind CSS, Design Responsivo
-- Bases de Dados & Cache: MySQL, SQL Server, Redis
+- Bases de Dados & Cache: PostgreSQL, MySQL, SQL Server, Redis
 - DevOps & Infraestrutura: Kubernetes, Docker, Linux, Windows, Bash
 - GitOps & CI/CD: Argo CD, Helm, Kustomize, Jenkins
 - Controlo de Versões: Git, SVN
 - Automação & Integração: Celery, n8n, REST APIs, Integração de APIs
-- IA & APIs: OpenAI API, DeepSeek API
+- Ferramentas & APIs de IA: Claude Code, OpenAI API, DeepSeek API
 - Plataformas & CMS: WordPress, CEGID Primavera, MES (Indústria 4.0)
 - Metodologias: Agile, Scrum
 - Outros: Integração de Sistemas, Automação, Liderança de Equipa, Coordenação de Projetos
+
+== Línguas
+
+- Português: nativo
+- Inglês: nível profissional

@@ -89,6 +89,20 @@ I am currently working as a Developer at Visionsoft, building industrial softwar
 == Projects
 
 #project(
+  name: "pretix PT Invoicing (open source, on PyPI)",
+  url: "https://github.com/afonsosantos/pretix-pt-invoicing",
+)
+- Django plugin for the pretix ticketing platform that issues certified Portuguese invoice-receipts and credit notes through the Fact.pt and Moloni APIs.
+- Runs issuance in background Celery tasks, with safeguards against issuing the same document twice when a call is retried.
+- Covered by an automated test suite that runs in CI on Python 3.11 to 3.14.
+
+#project(
+  name: "pretix euPago (open source, on PyPI)",
+  url: "https://github.com/afonsosantos/pretix-eupago",
+)
+- Django payment plugin that adds Multibanco and MB WAY to pretix through the euPago gateway, with automatic payment confirmation.
+
+#project(
   name: "AI CMS (PyCon Portugal 2025 Project)",
   url: "https://github.com/afonsosantos/ai-cms",
 )
@@ -131,7 +145,7 @@ I am currently working as a Developer at Visionsoft, building industrial softwar
 )
 
 #certificates(
-  name: "Microsoft Certified: Azure Fundamentals (SC-900)",
+  name: "Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)",
   issuer: "Microsoft",
   // url: "https://www.credly.com/badges/e71c6a7d-afd1-43be-9091-6aad3a0b52f4",
   date: "Jan 2023",
@@ -160,14 +174,19 @@ I am currently working as a Developer at Visionsoft, building industrial softwar
 == Skills
 
 - Programming Languages: PHP, JavaScript, Python, SQL
-- Frameworks & Libraries: Vue.js, Nuxt, Laravel, Django, jQuery
+- Frameworks & Libraries: Django, Wagtail, Laravel, Vue.js, Nuxt, jQuery
 - Frontend: Tailwind CSS, Responsive Design
-- Databases & Caching: MySQL, SQL Server, Redis
+- Databases & Caching: PostgreSQL, MySQL, SQL Server, Redis
 - DevOps & Infrastructure: Kubernetes, Docker, Linux, Windows, Bash
 - GitOps & CI/CD: Argo CD, Helm, Kustomize, Jenkins
 - Version Control: Git, SVN
 - Automation & Integration: Celery, n8n, REST APIs, API Integration
-- AI & APIs: OpenAI API, DeepSeek API
+- AI Tools & APIs: Claude Code, OpenAI API, DeepSeek API
 - Platforms & CMS: WordPress, CEGID Primavera, MES (Industry 4.0)
 - Methodologies: Agile, Scrum
 - Other: System Integration, Automation, Team Leadership, Project Coordination
+
+== Languages
+
+- Portuguese: native
+- English: professional working proficiency
