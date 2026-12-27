@@ -103,13 +103,18 @@ I am currently working as a Developer at Visionsoft, building industrial softwar
 - Django payment plugin that adds Multibanco and MB WAY to pretix through the euPago gateway, with automatic payment confirmation.
 
 #project(
+  name: "Homelab and self-hosting",
+)
+- Run a Proxmox VE server with 13 active Linux containers and a Windows VM, on a network I manage with MikroTik (routing, firewall, WireGuard VPN) and UniFi.
+- Host production services behind Nginx Proxy Manager and Cloudflare: my Wagtail site, pretix and pretalx for a conference, a Django intranet for event organisers, and five other websites.
+- Provision new sites from a container template with Bash scripts, with NAS backups up to every 6 hours.
+
+#project(
   name: "AI CMS (PyCon Portugal 2025 Project)",
   url: "https://github.com/afonsosantos/ai-cms",
 )
-- Built an AI-powered CMS using Django, developed during PyCon Portugal 2025.
-- Integrated the DeepSeek API to generate HTML/CSS pages dynamically from user prompts.
-- Focused on simplifying content creation by allowing non-technical users to generate complete web pages with minimal input.
-- Designed and implemented backend logic, API integration, and content generation workflows.
+- Built an AI-powered CMS in Django that generates HTML/CSS pages from user prompts through the DeepSeek API.
+- Lets non-technical users create complete web pages with minimal input.
 
 == Extracurricular Activities
 
@@ -177,7 +182,8 @@ I am currently working as a Developer at Visionsoft, building industrial softwar
 - Frameworks & Libraries: Django, Wagtail, Laravel, Vue.js, Nuxt, jQuery
 - Frontend: Tailwind CSS, Responsive Design
 - Databases & Caching: PostgreSQL, MySQL, SQL Server, Redis
-- DevOps & Infrastructure: Kubernetes, Docker, Linux, Windows, Bash
+- DevOps & Infrastructure: Kubernetes, Docker, Proxmox, Linux, Windows, Bash
+- Networking: MikroTik, UniFi, WireGuard, Nginx Proxy Manager, Cloudflare
 - GitOps & CI/CD: Argo CD, Helm, Kustomize, Jenkins
 - Version Control: Git, SVN
 - Automation & Integration: Celery, n8n, REST APIs, API Integration
@@ -188,5 +194,4 @@ I am currently working as a Developer at Visionsoft, building industrial softwar
 
 == Languages
 
-- Portuguese: native
-- English: professional working proficiency
+- Portuguese (native), English (professional working proficiency)

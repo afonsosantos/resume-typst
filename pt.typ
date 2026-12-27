@@ -105,13 +105,18 @@ Atualmente trabalho como Developer na Visionsoft, no desenvolvimento de software
 - Plugin Django de pagamentos que adiciona Multibanco e MB WAY ao pretix através da euPago, com confirmação automática dos pagamentos.
 
 #project(
+  name: "Homelab e self-hosting",
+)
+- Gestão de um servidor Proxmox VE com 13 contentores Linux ativos e uma VM Windows, numa rede gerida com MikroTik (routing, firewall, VPN WireGuard) e UniFi.
+- Alojamento de serviços em produção com Nginx Proxy Manager e Cloudflare: o meu site em Wagtail, pretix e pretalx de um congresso, uma intranet Django para organizadores de eventos e outros cinco websites.
+- Criação de novos sites com scripts Bash a partir de um template, com backups para NAS até de 6 em 6 horas.
+
+#project(
   name: "AI CMS (Projeto PyCon Portugal 2025)",
   url: "https://github.com/afonsosantos/ai-cms",
 )
-- Desenvolvimento de um CMS com integração de IA em Django, criado durante a PyCon Portugal 2025.
-- Integração da API DeepSeek para geração dinâmica de páginas HTML/CSS a partir de prompts do utilizador.
-- Foco na simplificação da criação de conteúdos, permitindo a utilizadores não técnicos gerar páginas completas com pouco input.
-- Desenvolvimento da lógica de backend, integração com APIs e fluxos de geração de conteúdo.
+- CMS em Django que gera páginas HTML/CSS a partir de prompts do utilizador, através da API DeepSeek.
+- Permite a utilizadores não técnicos criar páginas completas com pouco input.
 
 == Atividades Extracurriculares
 
@@ -175,7 +180,8 @@ Atualmente trabalho como Developer na Visionsoft, no desenvolvimento de software
 - Frameworks & Bibliotecas: Django, Wagtail, Laravel, Vue.js, Nuxt, jQuery
 - Frontend: Tailwind CSS, Design Responsivo
 - Bases de Dados & Cache: PostgreSQL, MySQL, SQL Server, Redis
-- DevOps & Infraestrutura: Kubernetes, Docker, Linux, Windows, Bash
+- DevOps & Infraestrutura: Kubernetes, Docker, Proxmox, Linux, Windows, Bash
+- Redes: MikroTik, UniFi, WireGuard, Nginx Proxy Manager, Cloudflare
 - GitOps & CI/CD: Argo CD, Helm, Kustomize, Jenkins
 - Controlo de Versões: Git, SVN
 - Automação & Integração: Celery, n8n, REST APIs, Integração de APIs
@@ -186,5 +192,4 @@ Atualmente trabalho como Developer na Visionsoft, no desenvolvimento de software
 
 == Línguas
 
-- Português: nativo
-- Inglês: nível profissional
+- Português (nativo), Inglês (nível profissional)
