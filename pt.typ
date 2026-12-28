@@ -108,7 +108,7 @@ Atualmente trabalho como Developer na Visionsoft, no desenvolvimento de software
   name: "Homelab e self-hosting",
 )
 - Gestão de um servidor Proxmox VE com 13 contentores Linux ativos e uma VM Windows, numa rede gerida com MikroTik (routing, firewall, VPN WireGuard) e UniFi.
-- Alojamento de serviços em produção com Nginx Proxy Manager e Cloudflare: o meu site em Wagtail, pretix e pretalx de um congresso, uma intranet Django para organizadores de eventos e outros cinco websites.
+- Alojamento de serviços em produção com Nginx Proxy Manager e Cloudflare: o meu site em Wagtail, pretix e pretalx de um congresso, uma intranet em FastAPI e Svelte para organizadores de eventos e outros cinco websites.
 - Criação de novos sites com scripts Bash a partir de um template, com backups para NAS até de 6 em 6 horas.
 
 #project(

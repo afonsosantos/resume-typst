@@ -106,7 +106,7 @@ I am currently working as a Developer at Visionsoft, building industrial softwar
   name: "Homelab and self-hosting",
 )
 - Run a Proxmox VE server with 13 active Linux containers and a Windows VM, on a network I manage with MikroTik (routing, firewall, WireGuard VPN) and UniFi.
-- Host production services behind Nginx Proxy Manager and Cloudflare: my Wagtail site, pretix and pretalx for a conference, a Django intranet for event organisers, and five other websites.
+- Host production services behind Nginx Proxy Manager and Cloudflare: my Wagtail site, pretix and pretalx for a conference, a FastAPI and Svelte intranet for event organisers, and five other websites.
 - Provision new sites from a container template with Bash scripts, with NAS backups up to every 6 hours.
 
 #project(
